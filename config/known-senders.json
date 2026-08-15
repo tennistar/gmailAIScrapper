@@ -1,0 +1,36 @@
+{
+  "alwaysStar": [
+    {
+      "email": "email@alert.ally.com",
+      "category": "financial_alert",
+      "reason": "Known Ally Bank account alert sender that should be reviewed."
+    }
+  ],
+  "alwaysArchive": [
+    {
+      "email": "jobs-noreply@linkedin.com",
+      "category": "job_alert",
+      "reason": "Automated LinkedIn job recommendations, not direct recruiter outreach."
+    },
+    {
+      "email": "notifications-noreply@linkedin.com",
+      "category": "social_notification",
+      "reason": "Automated LinkedIn activity notification."
+    },
+    {
+      "email": "aggregated@lensa.com",
+      "category": "job_alert",
+      "reason": "Automated Lensa job-board aggregation."
+    },
+    {
+      "email": "reply@ss.email.nextdoor.com",
+      "category": "social_notification",
+      "reason": "Automated Nextdoor activity notification."
+    },
+    {
+      "email": "info@tennis-warehouse.com",
+      "category": "promotion",
+      "reason": "Retail marketing email."
+    }
+  ]
+}

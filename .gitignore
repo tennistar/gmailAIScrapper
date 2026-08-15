@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Google OAuth credentials
+credentials.json
+token.json
+classify-email-working.js
+
+# Logs / runtime data
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Local model files
+*.gguf
+
+# Optional local backups
+*.backup.js
